@@ -273,92 +273,92 @@
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/-nSTXfqAp0Q?si=aFmjwov4zdfi-8Lp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/-nSTXfqAp0Q?si=aFmjwov4zdfi-8Lp" title="Video. Confección blusa camisera - Paso 1 Alistamiento para la confección de la blusa camisera" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 1 Alistamiento para la confección de la blusa camisera
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/Nnnyyza_MoA?si=JSYLE6cC_Oz3bW1I" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/Nnnyyza_MoA?si=JSYLE6cC_Oz3bW1I" title="Video. Confección blusa camisera - Paso 2 Preparar cuello" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 2 Preparar cuello
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/hPDn7IfhVBc?si=qh8_64r9sYmwZGTy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/hPDn7IfhVBc?si=qh8_64r9sYmwZGTy" title="Video. Confección blusa camisera - Paso 3 Preparar manga: coser portañuela" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 3 Preparar manga: coser portañuela
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/DQpNOCl7rNA?si=Ih8u2unwAQhyyN2g" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/DQpNOCl7rNA?si=Ih8u2unwAQhyyN2g" title="Video. Confección blusa camisera - Paso 4 Preparar delantero: coser pinzas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 4 Preparar delantero: coser pinzas
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/SluVFzi1TMQ?si=qh_2oQ8z43A5HuYI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/SluVFzi1TMQ?si=qh_2oQ8z43A5HuYI" title="Video. Confección blusa camisera - Paso 5 Preparar posterior: coser pinzas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 5 Preparar posterior: coser pinzas
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/nbSVr7Eivb4?si=mrRgaa8mp-3KTigg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/nbSVr7Eivb4?si=mrRgaa8mp-3KTigg" title="Video. Confección blusa camisera - Paso 6 Unir por hombros" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 6 Unir por hombros
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/X_uZ0diRmAc?si=i5SW_fGPR1dPTXeV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/X_uZ0diRmAc?si=i5SW_fGPR1dPTXeV" title="Video. Confección blusa camisera - Paso 7 Pespuntar hombros" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 7 Pespuntar hombros
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/J992gazUG4Q?si=trOXiXntUViXjmfG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/J992gazUG4Q?si=trOXiXntUViXjmfG" title="Video. Confección blusa camisera - Paso 8 Pegar cuello" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 8 Pegar cuello
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/Yys_W-Qegm8?si=Wulbo3Ox_1bbDvcj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/Yys_W-Qegm8?si=Wulbo3Ox_1bbDvcj" title="Video. Confección blusa camisera - Paso 9 Pespuntar cuello" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 9 Pespuntar cuello
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/vDLaAEtekiU?si=6bnWHNbFiMZurT0w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/vDLaAEtekiU?si=6bnWHNbFiMZurT0w" title="Video. Confección blusa camisera - Paso 10 Pegar mangas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 10 Pegar mangas
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/LhAfdyO6SwQ?si=FFesZluTX-f-G43T" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/LhAfdyO6SwQ?si=FFesZluTX-f-G43T" title="Video. Confección blusa camisera - Paso 11 Pespuntar mangas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 11 Pespuntar mangas
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/2-LQxwKxAg8?si=E-g6Chz2_9jgJYmB" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/2-LQxwKxAg8?si=E-g6Chz2_9jgJYmB" title="Video. Confección blusa camisera - Paso 12 Cerrar costados" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 12 Cerrar costados
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/rur1L35AtkU?si=z2Zvjfwop9E_OocR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/rur1L35AtkU?si=z2Zvjfwop9E_OocR" title="Video. Confección blusa camisera - Paso 13 Pegar puño" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 13 Pegar puño
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/RqEi78gtcXI?si=jFLmhiakRC7GmPec" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/RqEi78gtcXI?si=jFLmhiakRC7GmPec" title="Video. Confección blusa camisera - Paso 14 Pespuntar puño" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 14 Pespuntar puño
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/9KeIzCAmDdk?si=sx-aFYbNlTvnLuy-" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/9KeIzCAmDdk?si=sx-aFYbNlTvnLuy-" title="Video. Confección blusa camisera - Paso 15 Dobladillar ruedo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 15 Dobladillar ruedo
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/7AvAi_V2Dp4?si=pB9xLywuQHZ6YAsH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/7AvAi_V2Dp4?si=pB9xLywuQHZ6YAsH" title="Video. Confección blusa camisera - Paso 16 Marcar ojales y ojalar" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 16 Marcar ojales y ojalar
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/czCffc4c-m8?si=jXjC5UYc7yf4p04C" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/czCffc4c-m8?si=jXjC5UYc7yf4p04C" title="Video. Confección blusa camisera - Paso 17 Marcar botones y botonar" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 17 Marcar botones y botonar
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/bPATLUZk-Rk?si=8506f1FcPoSzf4-1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/bPATLUZk-Rk?si=8506f1FcPoSzf4-1" title="Video. Confección blusa camisera - Paso 18 Limpiar, revisar y planchar" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección blusa camisera - Paso 18 Limpiar, revisar y planchar
 
     .tit.mb-5(data-aos="fade-left")
@@ -372,62 +372,62 @@
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/CoyQBVH6FBw?si=wLoUVvaldjGzIr80" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/CoyQBVH6FBw?si=wLoUVvaldjGzIr80" title="Video. Confección pantalón de sudadera - Paso 1 Alistamiento para confección de pantalón de sudadera" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección pantalón de sudadera - Paso 1 Alistamiento para confección de pantalón de sudadera
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/xzTCBkvUqog?si=HdmV9mH1_KP6sQq4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/xzTCBkvUqog?si=HdmV9mH1_KP6sQq4" title="Video. Confección pantalón de sudadera - Paso 2 Medir cortar coser y marcar cuartas partes de elástico" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección pantalón de sudadera - Paso 2 Medir cortar coser y marcar cuartas partes de elástico
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/caaUgIe1Oc4?si=8cGMy1lqxrKXyhPi" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/caaUgIe1Oc4?si=8cGMy1lqxrKXyhPi" title="Video. Confección pantalón de sudadera - Paso 3 Coser bolsillos laterales" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección pantalón de sudadera - Paso 3 Coser bolsillos laterales
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/jyT9-WxB6co?si=Ih4LHZOd8QRfRC4k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/jyT9-WxB6co?si=Ih4LHZOd8QRfRC4k" title="Video. Confección pantalón de sudadera - Paso 4 Filetear bolsillos" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección pantalón de sudadera - Paso 4 Filetear bolsillos
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/PXo_eSzZIN8?si=MDRerJBd3HKfcSw_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/PXo_eSzZIN8?si=MDRerJBd3HKfcSw_" title="Video. Confección pantalón de sudadera - Paso 5 Unir costados incluyendo sesgo de embone" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección pantalón de sudadera - Paso 5 Unir costados incluyendo sesgo de embone
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/dtUAif4pX8A?si=VHMrzK0teDA7lLsO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/dtUAif4pX8A?si=VHMrzK0teDA7lLsO" title="Video. Confección pantalón de sudadera - Paso 6 Filetear costado" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección pantalón de sudadera - Paso 6 Filetear costado
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/cGhhQl9EuQ4?si=leSmvk7-a_Et7Kq_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/cGhhQl9EuQ4?si=leSmvk7-a_Et7Kq_" title="Video. Confección pantalón de sudadera - Paso 7 Unir por entrepierna" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección pantalón de sudadera - Paso 7 Unir por entrepierna
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/0_2vP_n7hBc?si=7dcsS-7OZkSlfO8X" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/0_2vP_n7hBc?si=7dcsS-7OZkSlfO8X" title="Video. Confección pantalón de sudadera - Paso 8 Unir tiros" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección pantalón de sudadera - Paso 8 Unir tiros
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/w9giXVi-324?si=BWHZvoSld5wDnjvz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/w9giXVi-324?si=BWHZvoSld5wDnjvz" title="Video. Confección pantalón de sudadera - Paso 9 Fijar elastico" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección pantalón de sudadera - Paso 9 Fijar elastico
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/vTOZXyB6BAs?si=e0olZ51dSJVv5smH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/vTOZXyB6BAs?si=e0olZ51dSJVv5smH" title="Video. Confección pantalón de sudadera - Paso 10 Dobladillar botas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección pantalón de sudadera - Paso 10 Dobladillar botas
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/9zyFhLg1faE?si=Jg0A2s1lWHhGDImF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/9zyFhLg1faE?si=Jg0A2s1lWHhGDImF" title="Video. Confección pantalón de sudadera - Paso 11 Sentar elastico" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección pantalón de sudadera - Paso 11 Sentar elastico
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/X3KTI-fk8LM?si=Pf6P4oDogfD2BQ9L" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/X3KTI-fk8LM?si=Pf6P4oDogfD2BQ9L" title="Video. Confección pantalón de sudadera - Paso 12 Limpiar y revisar prenda" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Confección pantalón de sudadera - Paso 12 Limpiar y revisar prenda
 
     .tit.mb-5(data-aos="fade-left")
@@ -438,7 +438,7 @@
       .col-lg-12
         figure
           .video
-            iframe(width="560" height="315" src="https://www.youtube.com/embed/a7QaZBpwKtc?si=21b0jcY2LeM0CcN0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+            iframe(width="560" height="315" src="https://www.youtube.com/embed/a7QaZBpwKtc?si=21b0jcY2LeM0CcN0" title="Video. Montaje de Cremallera Aletilla y Aletillón" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption Video. Montaje de Cremallera Aletilla y Aletillón
 
 

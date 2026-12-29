@@ -119,67 +119,67 @@
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/flBQ_7Rpd6c?si=6kFD2n7-fX-AVrxQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/flBQ_7Rpd6c?si=6kFD2n7-fX-AVrxQ" title="Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 1
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/Irek1OJp0Fo?si=QIgtDmMsL47hsZtl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/Irek1OJp0Fo?si=QIgtDmMsL47hsZtl" title="Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 2
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/0kYGQjMeHLs?si=apUZK_xdCjG7fHKZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/0kYGQjMeHLs?si=apUZK_xdCjG7fHKZ" title="Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 3
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/DOG6D5bEt-Y?si=MBMZ0kDgIW5OeSV1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/DOG6D5bEt-Y?si=MBMZ0kDgIW5OeSV1" title="Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 4
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/j5Jh83__Pa0?si=0aMGSq2Ta8oBE_yZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/j5Jh83__Pa0?si=0aMGSq2Ta8oBE_yZ" title="Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 5" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 5
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/212I54SfmfA?si=ky5NCMBRB0bQuSoc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/212I54SfmfA?si=ky5NCMBRB0bQuSoc" title="Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 6" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 6
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/EReJD8K1U9I?si=rDbbRw76VXI6S50D" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/EReJD8K1U9I?si=rDbbRw76VXI6S50D" title="Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 7" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 7
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/I1AUWjZJ4No?si=YFv27cf0kD0pdLJK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/I1AUWjZJ4No?si=YFv27cf0kD0pdLJK" title="Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 8
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/kIBGQ1-UNPk?si=AdeF4orqQfHV8XRy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/kIBGQ1-UNPk?si=AdeF4orqQfHV8XRy" title="Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 9" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 9
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/Vmqb8gsw8Ys?si=QAaQ4oAyQnRGoCfP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/Vmqb8gsw8Ys?si=QAaQ4oAyQnRGoCfP" title="Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 10" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 10
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/Vruid3fDKaA?si=0-0vP-II2jKOfEE3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/Vruid3fDKaA?si=0-0vP-II2jKOfEE3" title="Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 11" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 11
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/18A8TeBJ9Vs?si=6xv8TJBYGE3ouEnY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/18A8TeBJ9Vs?si=6xv8TJBYGE3ouEnY" title="Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 12" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 12
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/Qvr_FtX7kfk?si=DNzefYr0n-TGkJj4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/Qvr_FtX7kfk?si=DNzefYr0n-TGkJj4" title="Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 13" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto de máquina fileteadora con puntada de seguridad - Paso 13
 
     .tit.mb-5(data-aos="fade-left")
@@ -189,19 +189,19 @@
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-12
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/Hdts2Gyh1sw?si=5hw5xqIVNsuoxB0d" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/Hdts2Gyh1sw?si=5hw5xqIVNsuoxB0d" title="Video. Operaciones básicas para el manejo de máquina fileteadora Paso 1 Operación para unir piezas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption Video. Operaciones básicas para el manejo de máquina fileteadora Paso 1 Operación para unir piezas
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-12
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/Upg0Ki-GlmE?si=r6g_Xervz6AyagZG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/Upg0Ki-GlmE?si=r6g_Xervz6AyagZG" title="Video. Operaciones básicas para el manejo de máquina fileteadora Paso 2 Operación para hacer filete recto" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption Video. Operaciones básicas para el manejo de máquina fileteadora Paso 2 Operación para hacer filete recto
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-12
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/cTYaptACosQ?si=7mxAWKdYD8l1dUGT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/cTYaptACosQ?si=7mxAWKdYD8l1dUGT" title="Video. Operaciones básicas para el manejo de máquina fileteadora Paso 3 Operación para rematar en filete" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption Video. Operaciones básicas para el manejo de máquina fileteadora Paso 3 Operación para rematar en filete
 
     .tit.mb-5(data-aos="fade-left")
@@ -215,52 +215,52 @@
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/8KMdKLsGeXI?si=EMSObeyFz8SAJjnz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/8KMdKLsGeXI?si=EMSObeyFz8SAJjnz" title="Video. Puesta a punto máquina plana de una aguja paso 1 alistamiento de herramientas y elementos" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto máquina plana de una aguja paso 1 alistamiento de herramientas y elementos
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/iPocisS7WjE?si=4OaV8ni0c1ubX40m" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/iPocisS7WjE?si=4OaV8ni0c1ubX40m" title="Video. Puesta a punto máquina plana de una aguja paso 2 limpieza y orden del puesto de trabajo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto máquina plana de una aguja paso 2 limpieza y orden del puesto de trabajo
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/2vCy8OngaCs?si=M2vMgVx0lEymJOnR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/2vCy8OngaCs?si=M2vMgVx0lEymJOnR" title="Video. Puesta a punto máquina plana de una aguja paso 3 enhebrado hilo de aguja" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto máquina plana de una aguja paso 3 enhebrado hilo de aguja
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/X4GulQIAfNk?si=Evhw2oxAeLLSZmlI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/X4GulQIAfNk?si=Evhw2oxAeLLSZmlI" title="Video. Puesta a punto máquina plana de una aguja paso 4 enhebrado hilo de caja bobina" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto máquina plana de una aguja paso 4 enhebrado hilo de caja bobina
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/95qqFifhf5U?si=PBuYH9ns8jWTCRNY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/95qqFifhf5U?si=PBuYH9ns8jWTCRNY" title="Video. Puesta a punto máquina plana de una aguja paso 5 prueba de costura" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto máquina plana de una aguja paso 5 prueba de costura
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/9sTc_Kdyq4I?si=uppUNYBC_l_Qrohf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/9sTc_Kdyq4I?si=uppUNYBC_l_Qrohf" title="Video. Puesta a punto máquina plana de una aguja paso 6 tensión requerida de la máquina" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto máquina plana de una aguja paso 6 tensión requerida de la máquina
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/98kBVOcq-2w?si=5Bo5qGfjbpqAxbL7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/98kBVOcq-2w?si=5Bo5qGfjbpqAxbL7" title="Video. Puesta a punto máquina plana de una aguja paso 7 calibración de acuerdo con las especificaciones" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto máquina plana de una aguja paso 7 calibración de acuerdo con las especificaciones
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/FJnvY-4hMEk?si=TlsHp6LVlXWLR9iZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/FJnvY-4hMEk?si=TlsHp6LVlXWLR9iZ" title="Video. Puesta a punto máquina plana de una aguja paso 8 Nivel de arrastre" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto máquina plana de una aguja paso 8 Nivel de arrastre
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/UdXEZFcnBrs?si=L6eXXBQDkeBRFKWl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/UdXEZFcnBrs?si=L6eXXBQDkeBRFKWl" title="Video. Puesta a punto máquina plana de una aguja paso 9 Nivel de aceite" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto máquina plana de una aguja paso 9 Nivel de aceite
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/ryLeBlADyCA?si=Hru8aGmdLtzfy0E0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/ryLeBlADyCA?si=Hru8aGmdLtzfy0E0" title="Video. Puesta a punto máquina plana de una aguja paso 10 Dispositivos de seguridad" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Puesta a punto máquina plana de una aguja paso 10 Dispositivos de seguridad
 
     .tit.mb-5(data-aos="fade-left")
@@ -274,37 +274,37 @@
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/ekwF948qscg?si=3EAW09SF_ECFeCFK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/ekwF948qscg?si=3EAW09SF_ECFeCFK" title="Video. Operaciones básicas para el manejo en máquina plana de una aguja Paso 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Operaciones básicas para el manejo en máquina plana de una aguja Paso 1
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/Z9ZCp_foHH4?si=u31hVsJcohnysLW2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/Z9ZCp_foHH4?si=u31hVsJcohnysLW2" title="Video. Operaciones básicas para el manejo en máquina plana de una aguja Paso 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Operaciones básicas para el manejo en máquina plana de una aguja Paso 2
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/FjBGuqsTE5c?si=sMRIjtYwAbGz9gQQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/FjBGuqsTE5c?si=sMRIjtYwAbGz9gQQ" title="Video. Operaciones básicas para el manejo en máquina plana de una aguja Paso 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Operaciones básicas para el manejo en máquina plana de una aguja Paso 3
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/l7TtKJT6UkI?si=Ucmck5ea8QXFd479" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/l7TtKJT6UkI?si=Ucmck5ea8QXFd479" title="Video. Operaciones básicas para el manejo en máquina plana de una aguja Paso 4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Operaciones básicas para el manejo en máquina plana de una aguja Paso 4
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/u3M8N9yZezU?si=Nbrm_ES6eaP-vmby" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/u3M8N9yZezU?si=Nbrm_ES6eaP-vmby" title="Video. Operaciones básicas para el manejo en máquina plana de una aguja Paso 5" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Operaciones básicas para el manejo en máquina plana de una aguja Paso 5
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/LTTsA3P-mSs?si=8nA_jchCzqICMxWb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/LTTsA3P-mSs?si=8nA_jchCzqICMxWb" title="Video. Operaciones básicas para el manejo en máquina plana de una aguja Paso 6" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Operaciones básicas para el manejo en máquina plana de una aguja Paso 6
             .row.justify-content-center.align-items-center.mb-0(titulo="")
               .col-lg-11
                 .video
-                  iframe(width="560" height="315" src="https://www.youtube.com/embed/P7tGrZIEPQU?si=NAqXtMpAWIq0OZ6y" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+                  iframe(width="560" height="315" src="https://www.youtube.com/embed/P7tGrZIEPQU?si=NAqXtMpAWIq0OZ6y" title="Video. Operaciones básicas para el manejo en máquina plana de una aguja Paso 7" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
                 figcaption Video. Operaciones básicas para el manejo en máquina plana de una aguja Paso 7
 
     separador
@@ -481,7 +481,7 @@
       .col-lg-12
         figure
           .video
-            iframe(width="560" height="315" src="https://www.youtube.com/embed/4G54SSkiE8o?si=Gz61HFYLZV2am8KO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+            iframe(width="560" height="315" src="https://www.youtube.com/embed/4G54SSkiE8o?si=Gz61HFYLZV2am8KO" title="Video. Procesos especializados para el ensamble y acabado de prendas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption Video. Procesos especializados para el ensamble y acabado de prendas
 
 
