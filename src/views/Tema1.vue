@@ -354,7 +354,7 @@
               tr
                 td Elaboración de ojal
                 td Formar una abertura terminada que permite el paso del botón sin deteriorar el material.
-                td Máquina ojaliadora recta, ojaliadora de lágrima o equipo automático.
+                td Máquina ojaladora recta, ojaladora de lágrima o equipo automático.
                 td Delanteros, puños, pretinas, chaquetas, prendas infantiles y ropa institucional.
               tr
                 td Bordado básico

@@ -49,7 +49,7 @@
               tr
                 td Máquina o equipo
                 td Define el recurso técnico requerido para la operación.
-                td Relaciona máquina plana, fileteadora, recubridora, presilladora, botonadora u ojaliadora.
+                td Relaciona máquina plana, fileteadora, recubridora, presilladora, botonadora u ojaladora.
               tr
                 td Tiempo básico
                 td Registra el tiempo estimado para ejecutar una unidad de operación.

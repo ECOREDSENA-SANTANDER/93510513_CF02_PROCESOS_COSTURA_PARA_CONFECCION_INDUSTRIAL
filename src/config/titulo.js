@@ -1,1 +1,1 @@
-module.exports = 'Procesos de costura y terminados'
+module.exports = 'Procesos de costura especializada'
