@@ -19,7 +19,7 @@ export default {
   },
   data: () => ({
     cuestionario: {
-      tema: 'Procesos de costura y terminados.',
+      tema: 'Procesos de costura especializada.',
       titulo: 'Cuestionario',
       introduccion:
         '<b> Objetivo:</b> verificar la comprensión de los conceptos técnicos relacionados con operaciones de ensamble, técnicas de costura industrial, ruta operacional, tiempos básicos, flujo de producción y parámetros de calidad en prendas confeccionadas.',
@@ -62,7 +62,7 @@ export default {
           mensaje_correcto:
             'Se evidencia comprensión del ensamble como proceso técnico que integra piezas textiles para conformar la estructura funcional de una prenda.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 2,
@@ -99,7 +99,7 @@ export default {
           mensaje_correcto:
             'Se evidencia apropiación de los elementos de control que garantizan precisión durante la unión de piezas en el proceso de ensamble.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 3,
@@ -135,7 +135,7 @@ export default {
           mensaje_correcto:
             'Se evidencia comprensión del control técnico requerido en costuras curvas para conservar la forma de sisas, escotes, tiros o piezas anatómicas.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 4,
@@ -171,7 +171,7 @@ export default {
           mensaje_correcto:
             'Se evidencia dominio de los criterios técnicos necesarios para instalar cierres con estabilidad, alineación y funcionalidad.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 5,
@@ -206,7 +206,7 @@ export default {
           mensaje_correcto:
             'Se evidencia comprensión del dobladillo como operación de terminación que protege bordes, aporta estabilidad y mejora la presentación del producto.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 6,
@@ -242,7 +242,7 @@ export default {
           mensaje_correcto:
             'Se evidencia identificación de la costura de seguridad como recurso técnico para reforzar uniones y proteger bordes textiles.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 7,
@@ -275,7 +275,7 @@ export default {
           mensaje_correcto:
             'Se evidencia comprensión del fileteado como técnica de protección de bordes y terminación interna en prendas confeccionadas.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 8,
@@ -312,7 +312,7 @@ export default {
           mensaje_correcto:
             'Se evidencia apropiación del recubrimiento como técnica aplicada en prendas que requieren elasticidad, cobertura y terminación flexible.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 9,
@@ -346,7 +346,7 @@ export default {
           mensaje_correcto:
             'Se evidencia comprensión del presillado como operación especializada de refuerzo en puntos críticos de tensión.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 10,
@@ -380,7 +380,7 @@ export default {
           mensaje_correcto:
             'Se evidencia dominio del pegado de botón como operación que requiere firmeza, alineación y correspondencia con el sistema de cierre.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 11,
@@ -414,7 +414,7 @@ export default {
           mensaje_correcto:
             'Se evidencia comprensión del ojal como abertura técnica terminada que hace parte del sistema funcional de cierre de una prenda.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 12,
@@ -447,7 +447,7 @@ export default {
           mensaje_correcto:
             'Se evidencia apropiación del bordado básico como operación que requiere preparación del diseño, control de puntada y estabilidad del material.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 13,
@@ -483,7 +483,7 @@ export default {
           mensaje_correcto:
             'Se evidencia comprensión de la ruta operacional como instrumento técnico para ordenar operaciones, recursos, tiempos y controles en planta.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 14,
@@ -518,7 +518,7 @@ export default {
           mensaje_correcto:
             'Se evidencia comprensión de la secuencia de operaciones como orden técnico que guía la preparación, ensamble, refuerzo y terminación de la prenda.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 15,
@@ -551,7 +551,7 @@ export default {
           mensaje_correcto:
             'Se evidencia comprensión del tiempo básico como dato operativo para calcular capacidad, distribuir tareas y programar la producción.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 16,
@@ -587,7 +587,7 @@ export default {
           mensaje_correcto:
             'Se evidencia apropiación del flujo de producción como recorrido organizado de piezas, insumos y prendas dentro de la planta.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 17,
@@ -624,7 +624,7 @@ export default {
           mensaje_correcto:
             'Se evidencia capacidad para identificar señales de interrupción en el flujo, como acumulación de piezas, esperas y falta de insumos.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 18,
@@ -657,7 +657,7 @@ export default {
           mensaje_correcto:
             'Se evidencia comprensión de la simetría como parámetro de calidad que compara ubicación, largos, anchos y alineación entre partes de la prenda.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 19,
@@ -693,7 +693,7 @@ export default {
           mensaje_correcto:
             'Se evidencia comprensión de la limpieza y funcionalidad como criterios de calidad relacionados con presentación y uso adecuado de la prenda.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura especializada.',
         },
         {
           id: 20,
@@ -728,7 +728,7 @@ export default {
           mensaje_correcto:
             'Se evidencia comprensión del cumplimiento de especificaciones técnicas como comparación objetiva entre producto, ficha técnica, muestra aprobada y estándares definidos.',
           mensaje_incorrecto:
-            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los procesos de costura y terminados.',
+            'Se recomienda revisar nuevamente los contenidos del componente formativo relacionados con los de costura especializada.',
         },
       ],
       mensaje_final_aprobado:

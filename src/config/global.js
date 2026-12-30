@@ -2,7 +2,7 @@ export default {
   global: {
     Name: 'Procesos de costura especializada',
     Description:
-      'El componente formativo procesos de costura y terminados aborda los fundamentos técnicos necesarios para ejecutar y controlar operaciones de ensamble, costura industrial, ruta operacional y revisión de calidad en prendas de vestir. Sus contenidos integran la unión de piezas, costuras rectas y curvas, cierres, dobladillos, pespuntes, refuerzos, operaciones especializadas, tiempos básicos, flujo de producción y parámetros de acabado, con el propósito de fortalecer la comprensión del proceso productivo en confección industrial.',
+      'El componente formativo procesos de costura especializada aborda los fundamentos técnicos necesarios para ejecutar y controlar operaciones de ensamble, costura industrial, ruta operacional y revisión de calidad en prendas de vestir. Sus contenidos integran la unión de piezas, costuras rectas y curvas, cierres, dobladillos, pespuntes, refuerzos, operaciones especializadas, tiempos básicos, flujo de producción y parámetros de acabado, con el propósito de fortalecer la comprensión del proceso productivo en confección industrial.',
     imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.svg',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
     imagenesDecorativasBanner: [

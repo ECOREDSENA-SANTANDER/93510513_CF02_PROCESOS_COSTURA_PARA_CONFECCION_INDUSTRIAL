@@ -15,7 +15,7 @@
         :style="{'background-image': `url(${require_src('@/assets/curso/intro/1.png')})`}"
       )
       .bloque-texto-g__texto.p-lg-5.p-4.p-md-4
-        p.mb-0 El presente componente formativo desarrolla los principales procesos de costura y terminados aplicados a la confección industrial. Sus contenidos abordan las operaciones de ensamble, la unión de piezas, el control de márgenes, las costuras rectas y curvas, la instalación de cierres, la elaboración de dobladillos, los pespuntes, los refuerzos y las terminaciones funcionales. También se incluyen técnicas especializadas como presillado, pegado de botón, elaboración de ojal y bordado básico, por su incidencia en la resistencia, funcionalidad e identificación del producto.
+        p.mb-0 El presente componente formativo desarrolla los principales procesos de costura especializada aplicados a la confección industrial. Sus contenidos abordan las operaciones de ensamble, la unión de piezas, el control de márgenes, las costuras rectas y curvas, la instalación de cierres, la elaboración de dobladillos, los pespuntes, los refuerzos y las terminaciones funcionales. También se incluyen técnicas especializadas como presillado, pegado de botón, elaboración de ojal y bordado básico, por su incidencia en la resistencia, funcionalidad e identificación del producto.
         br
         br
         p.mb-0 La ruta operacional se integra como herramienta para organizar la secuencia de trabajo, definir el orden de ensamble, establecer tiempos básicos y comprender el flujo de producción en planta. Esta estructura permite relacionar cada operación con la maquinaria, los insumos, el personal operativo y los puntos de control requeridos para mantener continuidad durante el proceso productivo.
